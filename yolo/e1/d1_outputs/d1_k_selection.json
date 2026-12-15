@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-15 08:02:04",
+  "checkpoint": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e1_yolov8s_150ep_seed42\\weights\\best.pt",
+  "split": "val",
+  "score_source": "raw_pre_nms_anchor_scores",
+  "anchors_per_class": 5376,
+  "selection_criterion": "highest validation Macro AP (tie-breaker: Obsolete AP)",
+  "selected_k": 5,
+  "selection_reason": "Selected K=5 via highest validation Macro AP (0.587836 vs runner-up K=1: 0.586151).",
+  "candidates": {
+    "1": {
+      "active_roc_auc": 0.9876065928471427,
+      "active_ap": 0.9119596324561026,
+      "obsolete_roc_auc": 0.9385543221746351,
+      "obsolete_ap": 0.260341803175665,
+      "macro_ap": 0.5861507178158838,
+      "eds": 0.08337601327864838,
+      "eds_active": 0.08624443830819829,
+      "eds_obsolete": 0.08050758824909847
+    },
+    "3": {
+      "active_roc_auc": 0.9877179585083365,
+      "active_ap": 0.9101418106218664,
+      "obsolete_roc_auc": 0.937243247967835,
+      "obsolete_ap": 0.261064570042561,
+      "macro_ap": 0.5856031903322136,
+      "eds": 0.04794683168722606,
+      "eds_active": 0.03632778240156426,
+      "eds_obsolete": 0.059565880972887855
+    },
+    "5": {
+      "active_roc_auc": 0.9877656866488482,
+      "active_ap": 0.9091223901591141,
+      "obsolete_roc_auc": 0.9381172974390352,
+      "obsolete_ap": 0.2665490568489848,
+      "macro_ap": 0.5878357235040494,
+      "eds": 0.037398647414256164,
+      "eds_active": 0.02659986800152437,
+      "eds_obsolete": 0.04819742682698795
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "model": "E1",
+  "weights": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e1_yolov8s_150ep_seed42\\weights\\best.pt",
+  "split": "val",
+  "num_images": 690,
+  "detection_map": {
+    "map50": 0.3948299346503414,
+    "map50_95": 0.19732598854772992,
+    "active_map50": 0.6666769082840444,
+    "active_map50_95": 0.3390343953922395,
+    "obsolete_map50": 0.12298296101663846,
+    "obsolete_map50_95": 0.05561758170322045,
+    "ultralytics_op_p": 0.29066759085343924,
+    "ultralytics_op_r": 0.47358442871587464
+  },
+  "box_operating_point": {
+    "tau": 0.29,
+    "Active": {
+      "precision": 0.7266666666666667,
+      "recall": 0.6337209302325582,
+      "f1": 0.6770186335403726,
+      "tp": 109,
+      "fp": 41,
+      "fn": 63
+    },
+    "Obsolete": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 23
+    },
+    "macro": {
+      "precision": 0.36333333333333334,
+      "recall": 0.3168604651162791,
+      "f1": 0.3385093167701863
+    }
+  },
+  "image_level_derived": {
+    "Active": {
+      "threshold": 0.04,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9875270459462899,
+      "pr_auc": 0.9117580195528767,
+      "precision": 0.8455284552845529,
+      "recall": 0.9629629629629629,
+      "f1": 0.9004329004329005,
+      "specificity": 0.9673539518900344,
+      "tp": 104,
+      "fp": 19,
+      "fn": 4,
+      "tn": 563
+    },
+    "Obsolete": {
+      "threshold": 0.02,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9222970020103138,
+      "pr_auc": 0.1807387629643658,
+      "precision": 0.20512820512820512,
+      "recall": 0.47058823529411764,
+      "f1": 0.28571428571428564,
+      "specificity": 0.9539375928677564,
+      "tp": 8,
+      "fp": 31,
+      "fn": 9,
+      "tn": 642
+    },
+    "AnyTB": {
+      "threshold": 0.04,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9981725146198831,
+      "pr_auc": 0.9916097756859211,
+      "precision": 0.943089430894309,
+      "recall": 0.9666666666666667,
+      "f1": 0.9547325102880659,
+      "specificity": 0.987719298245614,
+      "tp": 116,
+      "fp": 7,
+      "fn": 4,
+      "tn": 563
+    },
+    "thresholds": {
+      "Active": 0.04,
+      "Obsolete": 0.02,
+      "AnyTB": 0.04
+    }
+  },
+  "image_level_global_head": {
+    "Active": {
+      "threshold": 0.19,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9904384625175003,
+      "pr_auc": 0.9111001373097873,
+      "precision": 0.8770491803278688,
+      "recall": 0.9907407407407407,
+      "f1": 0.9304347826086956,
+      "specificity": 0.9742268041237113,
+      "tp": 107,
+      "fp": 15,
+      "fn": 1,
+      "tn": 567
+    },
+    "Obsolete": {
+      "threshold": 0.75,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9302508521982344,
+      "pr_auc": 0.3048869736455232,
+      "precision": 0.4,
+      "recall": 0.35294117647058826,
+      "f1": 0.37500000000000006,
+      "specificity": 0.986627043090639,
+      "tp": 6,
+      "fp": 9,
+      "fn": 11,
+      "tn": 664
+    },
+    "AnyTB": {
+      "threshold": 0.41,
+      "used_fallback_tau": false,
+      "roc_auc": 0.9994736842105263,
+      "pr_auc": 0.9973812132162994,
+      "precision": 0.9834710743801653,
+      "recall": 0.9916666666666667,
+      "f1": 0.9875518672199171,
+      "specificity": 0.9964912280701754,
+      "tp": 119,
+      "fp": 2,
+      "fn": 1,
+      "tn": 568
+    },
+    "thresholds": {
+      "Active": 0.19,
+      "Obsolete": 0.75,
+      "AnyTB": 0.41
+    }
+  }
+}
