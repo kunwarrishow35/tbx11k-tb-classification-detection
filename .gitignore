@@ -54,3 +54,13 @@ Thumbs.db
 *.swo
 *~
 ~$*
+# model weights, caches, smoke tests
+*.pt
+*.pth
+**/weights/
+.cache/
+_smoke_*/
+
+
+internship_report/
+
