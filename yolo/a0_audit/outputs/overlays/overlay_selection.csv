@@ -1,0 +1,13 @@
+group,rank,group_median_area,image,line_no,phenotype,size_category,normalized_area,dist_to_median,aspect_ratio,overlay_file
+small_active,1,0.025575188100000004,tb0216.png,1,ActiveTuberculosis,small,0.025575188100000004,0.0,1.226360872786699,small_active_rank1_tb0216.png
+small_active,2,0.025575188100000004,tb0223.png,1,ActiveTuberculosis,small,0.025603269396,2.8081295999998063e-05,1.1787568106718052,small_active_rank2_tb0223.png
+small_active,3,0.025575188100000004,tb0499.png,2,ActiveTuberculosis,small,0.02541336588,0.0001618222200000033,1.2882133067530528,small_active_rank3_tb0499.png
+large_active,1,0.097289731394,tb0108.png,1,ActiveTuberculosis,large,0.097436248536,0.00014651714199999388,1.0363340475561513,large_active_rank1_tb0108.png
+large_active,2,0.097289731394,tb0287.png,1,ActiveTuberculosis,large,0.09714321425200001,0.00014651714199999388,0.8237668278960871,large_active_rank2_tb0287.png
+large_active,3,0.097289731394,tb0537.png,1,ActiveTuberculosis,large,0.09683155123200002,0.00045818016199998535,1.2109655699210682,large_active_rank3_tb0537.png
+small_obsolete,1,0.022539032671500002,tb0129.png,1,ObsoletePulmonaryTuberculosis,small,0.022947911363999998,0.00040887869249999625,1.0152182299495829,small_obsolete_rank1_tb0129.png
+small_obsolete,2,0.022539032671500002,tb0543.png,2,ObsoletePulmonaryTuberculosis,small,0.022130153979000002,0.0004088786924999997,1.3487989007814756,small_obsolete_rank2_tb0543.png
+small_obsolete,3,0.022539032671500002,tb0455.png,2,ObsoletePulmonaryTuberculosis,small,0.021624349208,0.0009146834635000017,1.2303804724979635,small_obsolete_rank3_tb0455.png
+large_obsolete,1,0.088182791628,tb0316.png,2,ObsoletePulmonaryTuberculosis,large,0.088182791628,0.0,0.8048058390279567,large_obsolete_rank1_tb0316.png
+large_obsolete,2,0.088182791628,tb0275.png,1,ObsoletePulmonaryTuberculosis,large,0.08959610356200001,0.0014133119340000166,0.9189396923609043,large_obsolete_rank2_tb0275.png
+large_obsolete,3,0.088182791628,tb0150.png,1,ObsoletePulmonaryTuberculosis,large,0.09082087324999999,0.0026380816219999936,0.8725486245641224,large_obsolete_rank3_tb0150.png

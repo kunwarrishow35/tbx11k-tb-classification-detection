@@ -1,0 +1,2 @@
+split,num_images,healthy_empty_images,active_positive_images,obsolete_positive_images,both_classes_images,active_boxes,obsolete_boxes,total_valid_boxes,invalid_or_malformed_boxes,active_boxes_per_image_all,obsolete_boxes_per_image_all,active_boxes_per_active_image,obsolete_boxes_per_obsolete_image,missing_label_files,split_csv_label_mismatches
+val,690,570,108,17,5,172,23,195,0,0.2492753623188406,0.03333333333333333,1.5925925925925926,1.3529411764705883,0,0

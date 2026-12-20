@@ -1,0 +1,11 @@
+{
+  "source_split": "train",
+  "pooled_classes": [
+    "ActiveTuberculosis",
+    "ObsoletePulmonaryTuberculosis"
+  ],
+  "n_train_valid_boxes": 837,
+  "p33_3_small_medium_boundary": 0.038495773282427995,
+  "p66_7_medium_large_boundary": 0.069794489624576,
+  "rule": "small: r <= p33.3; medium: p33.3 < r <= p66.7; large: r > p66.7"
+}
