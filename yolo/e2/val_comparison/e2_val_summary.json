@@ -1,0 +1,278 @@
+[
+  {
+    "model": "E1",
+    "lambda_e": 0.0,
+    "weights": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e1_yolov8s_150ep_seed42\\weights\\best.pt",
+    "run_info": {
+      "total_epochs": 150,
+      "best_epoch": 148,
+      "best_fitness": 0.21576,
+      "duration_seconds": 7967.57
+    },
+    "detection_map": {
+      "map50": 0.3948299346503414,
+      "map50_95": 0.19732598854772992,
+      "active_map50": 0.6666769082840444,
+      "active_map50_95": 0.3390343953922395,
+      "obsolete_map50": 0.12298296101663846,
+      "obsolete_map50_95": 0.05561758170322045,
+      "ultralytics_op_p": 0.29066759085343924,
+      "ultralytics_op_r": 0.47358442871587464
+    },
+    "box_operating_point": {
+      "tau": 0.29,
+      "Active": {
+        "precision": 0.7266666666666667,
+        "recall": 0.6337209302325582,
+        "f1": 0.6770186335403726,
+        "tp": 109,
+        "fp": 41,
+        "fn": 63
+      },
+      "Obsolete": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "macro": {
+        "precision": 0.36333333333333334,
+        "recall": 0.3168604651162791,
+        "f1": 0.3385093167701863
+      }
+    },
+    "global_head_best_pt": {
+      "active_roc_auc": 0.9904384625175003,
+      "active_ap": 0.9111001373097873,
+      "obsolete_roc_auc": 0.9302508521982344,
+      "obsolete_ap": 0.3048869736455232,
+      "macro_ap": 0.6079935554776552,
+      "active_f1_at_0p5": 0.9155555555555556,
+      "obsolete_f1_at_0p5": 0.19047619047619047
+    },
+    "global_head_epoch150_csv": {
+      "active_roc_auc": 0.9895793559882907,
+      "active_ap": 0.9071594004041476,
+      "obsolete_roc_auc": 0.937068438073595,
+      "obsolete_ap": 0.2763094609901352,
+      "macro_ap": 0.5917344306971414,
+      "active_f1_at_0p5": 0.9049773755656109,
+      "obsolete_f1_at_0p5": 0.3050847457627119,
+      "num_rows": 690
+    },
+    "eds_k5": {
+      "eds": 0.037398647414256164,
+      "eds_active": 0.02659986800152437,
+      "eds_obsolete": 0.04819742682698795
+    }
+  },
+  {
+    "model": "E2-A",
+    "lambda_e": 0.01,
+    "weights": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e2_yolov8s_150ep_seed42_le0p01\\weights\\best.pt",
+    "run_info": {
+      "total_epochs": 150,
+      "best_epoch": 147,
+      "best_fitness": 0.22478199999999998,
+      "duration_seconds": 8068.69
+    },
+    "detection_map": {
+      "map50": 0.400748522563837,
+      "map50_95": 0.19668663154730176,
+      "active_map50": 0.7003679746539935,
+      "active_map50_95": 0.3457870575999628,
+      "obsolete_map50": 0.10112907047368047,
+      "obsolete_map50_95": 0.04758620549464066,
+      "ultralytics_op_p": 0.8834646924325209,
+      "ultralytics_op_r": 0.33430232558139533
+    },
+    "box_operating_point": {
+      "tau": 0.23,
+      "Active": {
+        "precision": 0.7666666666666667,
+        "recall": 0.6686046511627907,
+        "f1": 0.7142857142857143,
+        "tp": 115,
+        "fp": 35,
+        "fn": 57
+      },
+      "Obsolete": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "macro": {
+        "precision": 0.38333333333333336,
+        "recall": 0.33430232558139533,
+        "f1": 0.35714285714285715
+      }
+    },
+    "global_head_best_pt": {
+      "active_roc_auc": 0.9905657375588647,
+      "active_ap": 0.928406614162838,
+      "obsolete_roc_auc": 0.9212481426448736,
+      "obsolete_ap": 0.18658376327616769,
+      "macro_ap": 0.5574951887195029,
+      "active_f1_at_0p5": 0.9298245614035088,
+      "obsolete_f1_at_0p5": 0.23636363636363636
+    },
+    "global_head_epoch150_csv": {
+      "active_roc_auc": 0.990024818633066,
+      "active_ap": 0.9164472444066546,
+      "obsolete_roc_auc": 0.923870291058474,
+      "obsolete_ap": 0.18998405718785935,
+      "macro_ap": 0.553215650797257,
+      "active_f1_at_0p5": 0.933920704845815,
+      "obsolete_f1_at_0p5": 0.17391304347826086,
+      "num_rows": 690
+    },
+    "eds_k5": {
+      "eds": 0.04813066106636835,
+      "eds_active": 0.029167350248980276,
+      "eds_obsolete": 0.06709397188375643
+    }
+  },
+  {
+    "model": "E2-B",
+    "lambda_e": 0.05,
+    "weights": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e2_yolov8s_150ep_seed42_le0p05\\weights\\best.pt",
+    "run_info": {
+      "total_epochs": 150,
+      "best_epoch": 131,
+      "best_fitness": 0.20667900000000003,
+      "duration_seconds": 8115.08
+    },
+    "detection_map": {
+      "map50": 0.37663685246036016,
+      "map50_95": 0.18408182388186894,
+      "active_map50": 0.656358856078815,
+      "active_map50_95": 0.31871275281535216,
+      "obsolete_map50": 0.09691484884190532,
+      "obsolete_map50_95": 0.049450894948385685,
+      "ultralytics_op_p": 0.8044704676703156,
+      "ultralytics_op_r": 0.3488372093023256
+    },
+    "box_operating_point": {
+      "tau": 0.22,
+      "Active": {
+        "precision": 0.6091370558375635,
+        "recall": 0.6976744186046512,
+        "f1": 0.6504065040650407,
+        "tp": 120,
+        "fp": 77,
+        "fn": 52
+      },
+      "Obsolete": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "macro": {
+        "precision": 0.30456852791878175,
+        "recall": 0.3488372093023256,
+        "f1": 0.3252032520325204
+      }
+    },
+    "global_head_best_pt": {
+      "active_roc_auc": 0.9894043528064146,
+      "active_ap": 0.898692800157221,
+      "obsolete_roc_auc": 0.9294642076741544,
+      "obsolete_ap": 0.31005181607346516,
+      "macro_ap": 0.604372308115343,
+      "active_f1_at_0p5": 0.9196428571428571,
+      "obsolete_f1_at_0p5": 0.2553191489361702
+    },
+    "global_head_epoch150_csv": {
+      "active_roc_auc": 0.9901361842942599,
+      "active_ap": 0.8918245749624768,
+      "obsolete_roc_auc": 0.9286775631500743,
+      "obsolete_ap": 0.2858331205005944,
+      "macro_ap": 0.5888288477315355,
+      "active_f1_at_0p5": 0.8981481481481481,
+      "obsolete_f1_at_0p5": 0.2926829268292683,
+      "num_rows": 690
+    },
+    "eds_k5": {
+      "eds": 0.032273025001959076,
+      "eds_active": 0.024721778972112415,
+      "eds_obsolete": 0.03982427103180574
+    }
+  },
+  {
+    "model": "E2-C",
+    "lambda_e": 0.1,
+    "weights": "C:\\Users\\kunwa\\Desktop\\IEEE RESEARCH\\yolo\\runs\\e2_yolov8s_150ep_seed42_le0p10\\weights\\best.pt",
+    "run_info": {
+      "total_epochs": 150,
+      "best_epoch": 145,
+      "best_fitness": 0.200312,
+      "duration_seconds": 8086.41
+    },
+    "detection_map": {
+      "map50": 0.3781479038648236,
+      "map50_95": 0.18286502313250447,
+      "active_map50": 0.6497469183993156,
+      "active_map50_95": 0.32518256552939645,
+      "obsolete_map50": 0.10654888933033153,
+      "obsolete_map50_95": 0.04054748073561237,
+      "ultralytics_op_p": 0.8403833438080854,
+      "ultralytics_op_r": 0.3430232558139535
+    },
+    "box_operating_point": {
+      "tau": 0.2,
+      "Active": {
+        "precision": 0.6703296703296703,
+        "recall": 0.7093023255813954,
+        "f1": 0.6892655367231638,
+        "tp": 122,
+        "fp": 60,
+        "fn": 50
+      },
+      "Obsolete": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 23
+      },
+      "macro": {
+        "precision": 0.33516483516483514,
+        "recall": 0.3546511627906977,
+        "f1": 0.3446327683615819
+      }
+    },
+    "global_head_best_pt": {
+      "active_roc_auc": 0.9910748377243223,
+      "active_ap": 0.9163894438083624,
+      "obsolete_roc_auc": 0.9118958133030329,
+      "obsolete_ap": 0.19551844744012734,
+      "macro_ap": 0.5559539456242448,
+      "active_f1_at_0p5": 0.9333333333333333,
+      "obsolete_f1_at_0p5": 0.21238938053097345
+    },
+    "global_head_epoch150_csv": {
+      "active_roc_auc": 0.9905339187985236,
+      "active_ap": 0.9090089001225947,
+      "obsolete_roc_auc": 0.9218599772747138,
+      "obsolete_ap": 0.21734264658897245,
+      "macro_ap": 0.5631757733557836,
+      "active_f1_at_0p5": 0.9285714285714286,
+      "obsolete_f1_at_0p5": 0.21052631578947367,
+      "num_rows": 690
+    },
+    "eds_k5": {
+      "eds": 0.04969172855350577,
+      "eds_active": 0.03179885361606883,
+      "eds_obsolete": 0.06758460349094272
+    }
+  }
+]
