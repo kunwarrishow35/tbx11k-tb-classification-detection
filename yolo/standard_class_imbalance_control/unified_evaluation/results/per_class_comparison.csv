@@ -1,0 +1,21 @@
+scope,metric,role,E1,C1,C2,C1_minus_E1,C2_minus_E1,C2_minus_C1
+Overall,mAP50-95,detection_primary,0.193228,0.114132,0.181979,-0.079097,-0.011249,0.067847
+Overall,mAP50,detection_secondary,0.389956,0.269967,0.378643,-0.119989,-0.011313,0.108677
+Overall,Precision,detection_op_point,0.845966,0.713552,0.283866,-0.132414,-0.562100,-0.429686
+Overall,Recall,detection_op_point,0.325581,0.284884,0.371967,-0.040698,0.046385,0.087083
+Active,AP50-95,detection_safety,0.335139,0.195251,0.302636,-0.139888,-0.032502,0.107385
+Active,AP50,detection_secondary,0.664775,0.460574,0.625535,-0.204201,-0.039240,0.164962
+Active,Precision,detection_op_point,0.691933,0.427105,0.512056,-0.264828,-0.179877,0.084951
+Active,Recall,detection_op_point,0.651163,0.569767,0.656977,-0.081395,0.005814,0.087209
+Obsolete,AP50-95,detection_critical_secondary,0.051318,0.033013,0.061322,-0.018306,0.010004,0.028309
+Obsolete,AP50,detection_critical_secondary,0.115137,0.079360,0.131751,-0.035778,0.016614,0.052392
+Obsolete,Precision,detection_op_point,1.000000,1.000000,0.055677,0.000000,-0.944323,-0.944323
+Obsolete,Recall,detection_op_point,0.000000,0.000000,0.086957,0.000000,0.086957,0.086957
+Global_Macro,PR-AUC (AP),global_supporting,0.607994,0.538692,0.534967,-0.069302,-0.073026,-0.003724
+Global_Macro,ROC-AUC,global_supporting,0.960345,0.950077,0.953484,-0.010267,-0.006861,0.003407
+Global_Active,PR-AUC (AP),global_supporting,0.911100,0.917488,0.926194,0.006388,0.015094,0.008706
+Global_Active,ROC-AUC,global_supporting,0.990438,0.988084,0.991488,-0.002355,0.001050,0.003405
+Global_Obsolete,PR-AUC (AP),global_supporting,0.304887,0.159895,0.143740,-0.144992,-0.161147,-0.016155
+Global_Obsolete,ROC-AUC,global_supporting,0.930251,0.912071,0.915479,-0.018180,-0.014771,0.003409
+Global_Active,F1@0.5 (supp.),supplementary_threshold,0.915556,0.913043,0.885845,-0.002512,-0.029711,-0.027199
+Global_Obsolete,F1@0.5 (supp.),supplementary_threshold,0.190476,0.194690,0.150000,0.004214,-0.040476,-0.044690

@@ -1,0 +1,85 @@
+{
+  "experiment": "C2_EQLv2_Gradient_Balancing",
+  "experiment_name": "c2_yolov8s_150ep_seed42_eqlv2_g12_m0p8_a4",
+  "base_formulation": "E1",
+  "created_utc": "2026-12-21T04:59:21.718727+00:00",
+  "balance_enabled": true,
+  "eqlv2_gamma": 12.0,
+  "eqlv2_mu": 0.8,
+  "eqlv2_alpha": 4.0,
+  "eqlv2_init_ratio": 100.0,
+  "eqlv2_eps": 1e-10,
+  "lambda_g": 0.1,
+  "epochs_configured": 150,
+  "stop_after_epochs": null,
+  "seed": 42,
+  "resumed": false,
+  "duration_seconds": 7697.96,
+  "test_split_accessed": false,
+  "audit_statistics_train_val_only": {
+    "train": {
+      "images": 3219,
+      "labels": 3219,
+      "healthy_empty": 2660,
+      "active_boxes": 657,
+      "obsolete_boxes": 180,
+      "total_boxes": 837,
+      "invalid_boxes": 0
+    },
+    "val": {
+      "images": 690,
+      "labels": 690,
+      "healthy_empty": 570,
+      "active_boxes": 172,
+      "obsolete_boxes": 23,
+      "total_boxes": 195,
+      "invalid_boxes": 0
+    }
+  },
+  "ultralytics_version": "8.4.189",
+  "pytorch_version": "2.14.1+cu130",
+  "python_version": "3.11.15 (main, Mar 10 2026, 18:12:25) [MSC v.1944 64 bit (AMD64)]",
+  "final_eqlv2_state": {
+    "num_classes": 2,
+    "gamma": 12.0,
+    "mu": 0.8,
+    "alpha": 4.0,
+    "init_ratio": 100.0,
+    "eps": 1e-10,
+    "total_steps": 120750,
+    "last_saved_epoch": 150,
+    "pos_grad": [
+      562271.78498378,
+      193722.77976286312
+    ],
+    "neg_grad": [
+      807423.3504403114,
+      309454.52826745843
+    ],
+    "pos_neg": [
+      0.6963779096519277,
+      0.6260137179037509
+    ],
+    "w_pos": [
+      4.104666345413783,
+      4.5588608331336165
+    ],
+    "w_neg": [
+      0.22383341364655432,
+      0.11028479171659578
+    ],
+    "epoch_steps": 805,
+    "epoch_pos_batches": [
+      358,
+      122
+    ],
+    "epoch_pos_grad_delta": [
+      2417.0858690301156,
+      941.5213700365517
+    ],
+    "epoch_neg_grad_delta": [
+      3790.4562815999584,
+      1632.9238256014125
+    ]
+  }
+}

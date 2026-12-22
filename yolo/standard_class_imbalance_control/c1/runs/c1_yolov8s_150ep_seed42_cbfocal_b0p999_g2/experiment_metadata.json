@@ -1,0 +1,50 @@
+{
+  "experiment_name": "c1_yolov8s_150ep_seed42_cbfocal_b0p999_g2",
+  "lambda_g": 0.1,
+  "beta": 0.999,
+  "gamma": 2.0,
+  "no_class_weights": false,
+  "train_box_counts": {
+    "0": 657,
+    "1": 180
+  },
+  "raw_effective_weights": {
+    "0": 0.0020756957901681087,
+    "1": 0.006067776713681892
+  },
+  "normalized_class_weights": {
+    "0": 0.5097814941198068,
+    "1": 1.4902185058801931
+  },
+  "applied_class_weights": [
+    0.5097814941198068,
+    1.4902185058801931
+  ],
+  "epochs": 150,
+  "seed": 42,
+  "stop_after_epochs": null,
+  "duration_seconds": 7890.92,
+  "audit_statistics_train_val_only": {
+    "train": {
+      "images": 3219,
+      "labels": 3219,
+      "healthy_empty": 2660,
+      "active_boxes": 657,
+      "obsolete_boxes": 180,
+      "total_boxes": 837,
+      "invalid_boxes": 0
+    },
+    "val": {
+      "images": 690,
+      "labels": 690,
+      "healthy_empty": 570,
+      "active_boxes": 172,
+      "obsolete_boxes": 23,
+      "total_boxes": 195,
+      "invalid_boxes": 0
+    }
+  },
+  "ultralytics_version": "8.4.189",
+  "pytorch_version": "2.14.1+cu130",
+  "python_version": "3.11.15 (main, Mar 10 2026, 18:12:25) [MSC v.1944 64 bit (AMD64)]"
+}

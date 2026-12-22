@@ -1,0 +1,26 @@
+[2026-12-21T05:12:39Z] ======================================================================
+[2026-12-21T05:12:39Z] UNIFIED VALIDATION EVALUATION: E1 vs C1 vs C2 (VALIDATION SPLIT ONLY)
+[2026-12-21T05:12:39Z] ======================================================================
+[2026-12-21T05:12:39Z] Environment: ultralytics=8.4.189, torch=2.14.1+cu130, python=3.11.15, device=0
+[2026-12-21T05:12:39Z] Shared protocol: imgsz=512, batch=4, conf=0.001, iou=0.7, max_det=300, half=False
+[2026-12-21T05:12:39Z] Test split policy: STRICTLY UNTOUCHED (val-only temporary YAML created without 'test' key).
+[2026-12-21T05:12:40Z] [Manifest] E1 best.pt | params=11,138,168 (global_head=1,794) | best_ep_csv=148 (fit=0.215760) | sha256=89072a46fefa620967dab2c632146fc1e70e32e2d365146ecbd09cb3ad7617e9
+[2026-12-21T05:12:40Z] [Manifest] C1 best.pt | params=11,138,168 (global_head=1,794) | best_ep_csv=141 (fit=0.132722) | sha256=13dc7d581be4853de6f853398c86b01cfa17668738398d1e311b68cb88b66b6f
+[2026-12-21T05:12:40Z] [Manifest] C2 best.pt | params=11,138,168 (global_head=1,794) | best_ep_csv=139 (fit=0.202430) | sha256=642902d81661c2bf30cac84001b4ee9f0273a648d3d39e0053e294e3c59edd0d
+[2026-12-21T05:12:40Z] [Protocol Check] All 19 non-imbalance training settings match across E1, C1, and C2.
+[2026-12-21T05:12:41Z] [Val GT Verified] images=690 | healthy=570, active_only=103, obsolete_only=12, mixed=5 | active_pos=108, obsolete_pos=17 | boxes: Active=172, Obsolete=23, Total=195
+[2026-12-21T05:12:41Z] --- Evaluating E1: C:\Users\kunwa\Desktop\IEEE RESEARCH\yolo\runs\e1_yolov8s_150ep_seed42\weights\best.pt ---
+[2026-12-21T05:12:53Z] [E1 Detection] P=0.8460 R=0.3256 mAP50=0.3900 mAP50-95=0.1932 | Active AP50=0.6648 AP50-95=0.3351 | Obsolete AP50=0.1151 AP50-95=0.0513
+[2026-12-21T05:12:53Z] [E1 Global Head] Active ROC-AUC=0.9904 PR-AUC(AP)=0.9111 (F1@0.5=0.9156) | Obsolete ROC-AUC=0.9303 PR-AUC(AP)=0.3049 (F1@0.5=0.1905) | Macro PR-AUC(AP)=0.6080
+[2026-12-21T05:12:53Z] --- Evaluating C1: C:\Users\kunwa\Desktop\IEEE RESEARCH\yolo\standard_class_imbalance_control\c1\runs\c1_yolov8s_150ep_seed42_cbfocal_b0p999_g2\weights\best.pt ---
+[2026-12-21T05:13:06Z] [C1 Detection] P=0.7136 R=0.2849 mAP50=0.2700 mAP50-95=0.1141 | Active AP50=0.4606 AP50-95=0.1953 | Obsolete AP50=0.0794 AP50-95=0.0330
+[2026-12-21T05:13:06Z] [C1 Global Head] Active ROC-AUC=0.9881 PR-AUC(AP)=0.9175 (F1@0.5=0.9130) | Obsolete ROC-AUC=0.9121 PR-AUC(AP)=0.1599 (F1@0.5=0.1947) | Macro PR-AUC(AP)=0.5387
+[2026-12-21T05:13:06Z] --- Evaluating C2: C:\Users\kunwa\Desktop\IEEE RESEARCH\yolo\standard_class_imbalance_control\c2\runs\c2_yolov8s_150ep_seed42_eqlv2_g12_m0p8_a4\weights\best.pt ---
+[2026-12-21T05:13:14Z] [C2 Detection] P=0.2839 R=0.3720 mAP50=0.3786 mAP50-95=0.1820 | Active AP50=0.6255 AP50-95=0.3026 | Obsolete AP50=0.1318 AP50-95=0.0613
+[2026-12-21T05:13:14Z] [C2 Global Head] Active ROC-AUC=0.9915 PR-AUC(AP)=0.9262 (F1@0.5=0.8858) | Obsolete ROC-AUC=0.9155 PR-AUC(AP)=0.1437 (F1@0.5=0.1500) | Macro PR-AUC(AP)=0.5350
+[2026-12-21T05:13:14Z] [Sanity PASS] E1 global ROC-AUC matches D1 reference (0.9904 / 0.9303): 0.9904 / 0.9303
+[2026-12-21T05:13:14Z] [Integrity PASS] E1 checkpoint SHA-256 unchanged.
+[2026-12-21T05:13:14Z] [Integrity PASS] C1 checkpoint SHA-256 unchanged.
+[2026-12-21T05:13:14Z] [Integrity PASS] C2 checkpoint SHA-256 unchanged.
+[2026-12-21T05:13:14Z] Saved all CSV and JSON result files under results/.
+[2026-12-21T05:13:14Z] UNIFIED VALIDATION EVALUATION COMPLETED SUCCESSFULLY.
